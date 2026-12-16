@@ -28,6 +28,12 @@ CH5 Spring Plus 과제입니다.
 9. Spring Security 적용
 - 기존 Filter 및 ArgumentResolver 기반의 인증·인가 방식을 Spring Security 기반으로 변경
 
+### Level 3 - 도전 기능
+
+11. Transaction 심화
+- REQUIRES_NEW를 활용하여 매니저 등록과 요청 로그 저장을 독립적인 트랜잭션으로 처리
+- 매니저 등록 실패 시에도 요청 로그가 저장되도록 구현
+
 ## TIL 및 Trouble Shooting
 과제를 진행하며 학습한 내용과 문제 해결 과정을 블로그에 정리하였습니다.
 - [네이버 블로그](https://blog.naver.com/gustlr252)
